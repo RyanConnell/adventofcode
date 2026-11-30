@@ -1,4 +1,4 @@
-module github.com/RyanConnell/adventocode/2025
+module github.com/RyanConnell/adventofcode/2025
 
 go 1.24.11
 

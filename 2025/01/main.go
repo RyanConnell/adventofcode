@@ -5,7 +5,7 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/RyanConnell/adventocode/2025/pkg/parser"
+	"github.com/RyanConnell/adventofcode/2025/pkg/parser"
 )
 
 const MAXSIZE = 100

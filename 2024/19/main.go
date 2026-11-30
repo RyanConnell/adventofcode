@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/RyanConnell/adventocode/2024/pkg/parser"
+	"github.com/RyanConnell/adventofcode/2024/pkg/parser"
 )
 
 func main() {

@@ -3,7 +3,7 @@ package main
 import (
 	"testing"
 
-	"github.com/RyanConnell/adventocode/2025/pkg/tester"
+	"github.com/RyanConnell/adventofcode/2025/pkg/tester"
 )
 
 func TestDay10(t *testing.T) {
