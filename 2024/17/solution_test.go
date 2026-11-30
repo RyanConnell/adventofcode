@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/RyanConnell/adventofcode/2024/pkg/tester"
+	"github.com/RyanConnell/adventofcode/pkg/tester"
 )
 
 func TestDay17(t *testing.T) {
@@ -86,7 +86,7 @@ func TestMemory(t *testing.T) {
 				t.Errorf("output did not match; want %q got %q", tc.expected, out)
 			}
 			if !reflect.DeepEqual(tc.expectedRegisters, memory.Registers) {
-				t.Errorf("registers did not match; want %q got %q",
+				t.Errorf("registers did not match; want %v got %v",
 					tc.expectedRegisters, memory.Registers)
 			}
 		})

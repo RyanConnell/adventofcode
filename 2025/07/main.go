@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	"github.com/RyanConnell/adventofcode/2025/pkg/parser"
+	"github.com/RyanConnell/adventofcode/pkg/parser"
 )
 
 func main() {

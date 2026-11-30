@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/RyanConnell/adventofcode/2024/pkg/parser"
-	"github.com/RyanConnell/adventofcode/2024/pkg/pprof"
+	"github.com/RyanConnell/adventofcode/pkg/parser"
+	"github.com/RyanConnell/adventofcode/pkg/pprof"
 )
 
 func main() {

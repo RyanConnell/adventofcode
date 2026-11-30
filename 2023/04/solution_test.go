@@ -3,7 +3,7 @@ package main
 import (
 	"testing"
 
-	"github.com/RyanConnell/adventofcode/2023/pkg/tester"
+	"github.com/RyanConnell/adventofcode/pkg/tester"
 )
 
 // Note: Part 1 and 2 are running the same code here, so timings wont really differ.

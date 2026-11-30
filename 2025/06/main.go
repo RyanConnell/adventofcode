@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/RyanConnell/adventofcode/2025/pkg/parser"
+	"github.com/RyanConnell/adventofcode/pkg/parser"
 )
 
 func main() {

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/RyanConnell/adventofcode/2024/pkg/parser"
+	"github.com/RyanConnell/adventofcode/pkg/parser"
 )
 
 type TestCase[V comparable] struct {

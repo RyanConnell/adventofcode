@@ -5,7 +5,7 @@ import (
 	"math"
 	"strings"
 
-	"github.com/RyanConnell/adventofcode/2023/pkg/parser"
+	"github.com/RyanConnell/adventofcode/pkg/parser"
 )
 
 func main() {
