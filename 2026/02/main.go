@@ -26,7 +26,6 @@ func main() {
 
 /// Part 1 \\\
 
-var ordering []rune = []rune{'r', 'o', 'y', 'g', 'b', 'v'}
 var distances = map[rune]int{
 	'r': 0,
 	'o': 1,
@@ -53,34 +52,17 @@ func solve(lines []string) (int, error) {
 /// Part 2 \\\
 
 func solvePart2(lines []string) (int, error) {
-	paths := make(map[rune]int)
-	start := 'r'
+	seen := []bool{false, false, false, false, false, false}
 	for _, char := range lines[0] {
-		paths[char]++
+		seen[distances[char]] = true
 	}
 
-	var travelled int
-	for {
-		// Find next best move
-		var next string
-		for i := 0; i <= 6; i++ {
-			check := ordering[(distances[start]-i+6)%6]
-			if paths[check] > 0 {
-				paths[check]--
-				next = string(check)
-				break
-			}
-		}
-		if next == "" {
+	travelled := len(lines[0]) * 6
+	for i := 1; i < 6; i++ {
+		if seen[i] {
+			travelled -= 6 - i
 			break
 		}
-
-		distance := distances[rune(next[0])] - distances[start]
-		if distance <= 0 {
-			distance += 6
-		}
-		start = rune(next[0])
-		travelled += distance
 	}
 
 	return travelled, nil
