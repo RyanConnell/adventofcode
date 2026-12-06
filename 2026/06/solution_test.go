@@ -21,4 +21,12 @@ func TestDay06(t *testing.T) {
 			Expected:    513,
 		},
 	})
+	tester.TimeAndCheck(6, []tester.TestCase[string]{
+		{
+			Description: "Part 2",
+			File:        "input.txt",
+			Solution:    solvePart2,
+			Expected:    "45,36",
+		},
+	})
 }
