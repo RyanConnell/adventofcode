@@ -1,0 +1,3 @@
+A is at 10,10
+A is between B and X
+B is 20,20 from X

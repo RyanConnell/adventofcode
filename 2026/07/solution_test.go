@@ -20,5 +20,23 @@ func TestDay07(t *testing.T) {
 			Solution:    solve,
 			Expected:    "18360,14915",
 		},
+		{
+			Description: "Part 2 (sample2)",
+			File:        "sample2.txt",
+			Solution:    solvePart2,
+			Expected:    "90,150",
+		},
+		{
+			Description: "Part 2",
+			File:        "sample3.txt",
+			Solution:    solvePart2,
+			Expected:    "30,30",
+		},
+		{
+			Description: "Part 2",
+			File:        "input.txt",
+			Solution:    solvePart2,
+			Expected:    "N/A",
+		},
 	})
 }
